@@ -41,7 +41,6 @@ const App = () => {
       const data = await response.json()
       setMovies(data.results || [])
 
-      // Only update search count if it's a user search and movies exist
       if (query && data.results.length > 0) {
         await updateSearchCount(query.toLowerCase(), data.results[0])
       }
