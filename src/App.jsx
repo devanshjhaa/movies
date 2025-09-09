@@ -80,7 +80,7 @@ const App = () => {
         </header>
 
         <section className="all-movies">
-          <h2 className="text-white text-xxl mb-4">Trending📈</h2>
+          <h2 className="text-white text-xxl mb-4">Trending Movies📈</h2>
 
           {errorMessage ? (
             <p className="text-red-500">{errorMessage}</p>
